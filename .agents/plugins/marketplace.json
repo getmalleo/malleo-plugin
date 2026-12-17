@@ -1,0 +1,21 @@
+{
+  "name": "malleo",
+  "interface": {
+    "displayName": "Malleo"
+  },
+  "plugins": [
+    {
+      "name": "malleo",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/getmalleo/malleo-plugin.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

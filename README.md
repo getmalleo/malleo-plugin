@@ -1,0 +1,66 @@
+<p align="center"><img src="assets/logo.png" width="96" height="96" alt="Malleo"></p>
+
+# Malleo for ChatGPT, Codex, Cursor and Gemini CLI
+
+[Malleo](https://getmalleo.com) lets the people who use your web app change it by asking, and shows your team what
+they changed. This plugin connects your AI agent to your Malleo workspace, so you can set Malleo up in your app, read
+what your dashboard says, turn what your users asked for into work, and change who can ask.
+
+It is one package in the open [Agent Plugins](https://agent-plugins.org) format: a connection to Malleo's MCP server
+and four skills written in plain Markdown.
+
+## Add it to your agent
+
+| Agent | How |
+|---|---|
+| ChatGPT and Codex | Find **Malleo** in the plugin directory once it is listed. Until then, in Codex: `codex plugin marketplace add getmalleo/malleo-plugin`, then add Malleo from the **Malleo** marketplace. |
+| Cursor | Find **Malleo** in the marketplace once it is listed, or copy this folder into `~/.cursor/plugins/local/malleo` and reload. |
+| Gemini CLI | `gemini extensions install https://github.com/getmalleo/malleo-plugin` |
+| Claude Code | Use [Malleo for Claude Code](https://github.com/suhaanm/malleo-claude-plugin), listed in Anthropic's plugin directory. |
+| Any other MCP client | Add the server `https://getmalleo.com/mcp` (Streamable HTTP, OAuth). |
+
+The first time the agent uses a Malleo tool, it opens getmalleo.com in your browser: sign in, pick the workspace and
+choose what it may do.
+
+## What you can ask
+
+| Skill | What it does |
+|---|---|
+| setup | Adds Malleo to your app: works out the stack, picks or creates the project, has Malleo run its server with your app's addresses and sign-in, adds Malleo's tag to your pages, connects the databases and code you choose, and checks that the widget loads. |
+| insights | Reads your dashboard for a period and reports what matters: the numbers, unusual days, what people asked for, what happened to their changes, who comes back, changes that broke, usage against your plan and what waits for your team, with next steps. |
+| requests | Groups what your users asked Malleo for and couldn't get, ranks it by how many people asked, and files the ones you choose in Linear, Jira or GitHub Issues, or builds one in your codebase. |
+| who-can-ask | Changes who may ask Malleo and how often, shows how many people would gain or lose access, and saves only when you agree. |
+
+You don't have to name the skills. Ask in your own words ("how did Malleo do this month?", "limit free users to five
+changes a day") and the agent picks the right one. It can also use any of Malleo's tools directly.
+
+## Safe by design
+
+- The agent acts as you, in the workspace you pick, with your role. It can't do anything your role can't.
+- At sign-in you choose what it may do: see insights and settings (always), set things up, create API keys, and
+  connect databases and code (the last two off unless you tick them). An agent that asks also sees your name and
+  email, so it can tell your accounts apart.
+- Anything risky (pausing or archiving a project, taking access away, revoking a key, disconnecting a database or a
+  code host) shows you a preview first and happens only after you say yes.
+- Every change is in your workspace's audit log, marked with the agent's name.
+- Billing, your team, roles and AI provider keys stay in the dashboard.
+- End the connection at any time in the Malleo dashboard, under Settings, AI agents.
+
+## Data it sends
+
+Each tool call goes to Malleo's MCP server, signed in as you, with what the agent passes to that tool: a project, a
+period, a rule you asked for, a note, and, only when you ask for them to be connected, a database's address or a code
+host's access token. The answers come from your Malleo workspace: figures, settings and what your app's users asked
+for. Your users' names and emails stay hidden unless a workspace admin turns them on. Malleo's
+[privacy policy](https://getmalleo.com/legal/privacy) covers what Malleo keeps.
+
+## Help
+
+Docs: [getmalleo.com/docs](https://getmalleo.com/docs#mcp). Support: [getmalleo.com/support](https://getmalleo.com/support)
+or support@getmalleo.com.
+
+Malleo's MCP server works on every Malleo plan, Free included. Tools a plan doesn't include say which plan unlocks them.
+
+## License
+
+MIT
