@@ -1,0 +1,24 @@
+{
+  "name": "malleo",
+  "description": "Set Malleo up in your app and run it from your AI agent: add it to your codebase with Malleo running its server, read your dashboard's insights, turn what your users asked for into work, and change who can ask. Connects to Malleo's MCP server with one sign-in.",
+  "version": "1.0.1",
+  "author": {
+    "name": "Malleo",
+    "email": "support@getmalleo.com"
+  },
+  "homepage": "https://getmalleo.com/docs#mcp",
+  "repository": "https://github.com/getmalleo/malleo-plugin",
+  "license": "MIT",
+  "keywords": [
+    "malleo",
+    "mcp",
+    "insights",
+    "analytics",
+    "setup",
+    "feature-requests",
+    "access-control",
+    "customization"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": ".cursor-plugin/mcp.json"
+}
