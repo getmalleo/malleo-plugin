@@ -1,6 +1,6 @@
 {
   "name": "malleo",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Set Malleo up in your app, read its insights, triage what users asked for and change who can ask, from Gemini CLI.",
   "mcpServers": {
     "malleo": {
