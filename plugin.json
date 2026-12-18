@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "malleo",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Set Malleo up in your app and run it from your AI agent: add it to your codebase with Malleo running its server, read your dashboard's insights, turn what your users asked for into work, and change who can ask. Connects to Malleo's MCP server with one sign-in.",
   "author": {
     "name": "Malleo",
@@ -27,7 +27,7 @@
       "interface": {
         "displayName": "Malleo",
         "shortDescription": "Set up Malleo, read insights",
-        "longDescription": "Malleo lets the people who use your web app change it by asking, and shows your team what they changed. This plugin connects your AI agent to your Malleo workspace.\n\nSet up: create a project for your app, have Malleo run its server with your app's addresses and sign-in, add Malleo's tag to your pages, connect the databases and code you want Malleo to reach, and check the widget loads.\n\nInsights: headline figures, unusual days, what people asked for, what happened to their changes, who comes back, usage against your plan and what waits for your team, each with a suggested next step.\n\nRequests and access: group what users asked for, file the chosen ones in Linear, Jira or GitHub Issues, and change who can ask and how much.\n\nFor teams that build web apps with Malleo. The agent acts as you, in the workspace you pick, and can never do more than your role and plan allow. Risky changes come back as a preview and only happen when you say yes. Billing, plans, the team, roles and AI provider keys stay in the dashboard. Needs a Malleo account; the free plan works.",
+        "longDescription": "Malleo lets the people who use your web app change it by asking, and shows your team what they changed. This plugin connects your AI agent to your Malleo workspace.\n\nSet up: create a project for your app, have Malleo run its server with your app's addresses and sign-in, add Malleo's tag to your pages, connect the databases, code and services you want Malleo to reach (your tracker, your own AI provider keys, people data, webhooks), and check the widget loads.\n\nInsights: headline figures, unusual days, what people asked for, what happened to their changes, who comes back, usage against your plan and what waits for your team, each with a suggested next step.\n\nRequests and access: group what users asked for, file the chosen ones in Linear, Jira or GitHub Issues, and change who can ask and how much.\n\nFor teams that build web apps with Malleo. The agent acts as you, in the workspace you pick, and can never do more than your role and plan allow. Risky changes come back as a preview and only happen when you say yes. Billing, plans, the team and roles stay in the dashboard. Needs a Malleo account; the free plan works.",
         "developerName": "Malleo",
         "category": "Developer Tools",
         "capabilities": [
@@ -35,8 +35,8 @@
           "Read insights and usage",
           "Triage what users asked for",
           "Change who can ask",
-          "Create API keys",
-          "Connect databases and code"
+          "Create API keys and webhooks",
+          "Connect data and services"
         ],
         "websiteURL": "https://getmalleo.com",
         "supportURL": "https://getmalleo.com/support",

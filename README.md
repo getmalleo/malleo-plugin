@@ -26,7 +26,7 @@ choose what it may do.
 
 | Skill | What it does |
 |---|---|
-| setup | Adds Malleo to your app: works out the stack, picks or creates the project, has Malleo run its server with your app's addresses and sign-in, adds Malleo's tag to your pages, connects the databases and code you choose, and checks that the widget loads. |
+| setup | Adds Malleo to your app: works out the stack, picks or creates the project, has Malleo run its server with your app's addresses and sign-in, adds Malleo's tag to your pages, connects the databases, code and services you choose (your tracker, your own AI provider keys, people data, webhooks), and checks that the widget loads. |
 | insights | Reads your dashboard for a period and reports what matters: the numbers, unusual days, what people asked for, what happened to their changes, who comes back, changes that broke, usage against your plan and what waits for your team, with next steps. |
 | requests | Groups what your users asked Malleo for and couldn't get, ranks it by how many people asked, and files the ones you choose in Linear, Jira or GitHub Issues, or builds one in your codebase. |
 | who-can-ask | Changes who may ask Malleo and how often, shows how many people would gain or lose access, and saves only when you agree. |
@@ -37,20 +37,21 @@ changes a day") and the agent picks the right one. It can also use any of Malleo
 ## Safe by design
 
 - The agent acts as you, in the workspace you pick, with your role. It can't do anything your role can't.
-- At sign-in you choose what it may do: see insights and settings (always), set things up, create API keys, and
-  connect databases and code (the last two off unless you tick them). An agent that asks also sees your name and
+- At sign-in you choose what it may do: see insights and settings (always), set things up, create API keys and
+  webhooks, and connect data and services (the last two off unless you tick them). An agent that asks also sees your name and
   email, so it can tell your accounts apart.
-- Anything risky (pausing or archiving a project, taking access away, revoking a key, disconnecting a database or a
-  code host) shows you a preview first and happens only after you say yes.
+- Anything risky (pausing or archiving a project, taking access away, revoking a key, a webhook's new secret,
+  disconnecting a database, code host, tracker, AI provider key or people data) shows you a preview first and happens
+  only after you say yes.
 - Every change is in your workspace's audit log, marked with the agent's name.
-- Billing, your team, roles and AI provider keys stay in the dashboard.
+- Billing, your team and roles stay in the dashboard.
 - End the connection at any time in the Malleo dashboard, under Settings, AI agents.
 
 ## Data it sends
 
 Each tool call goes to Malleo's MCP server, signed in as you, with what the agent passes to that tool: a project, a
-period, a rule you asked for, a note, and, only when you ask for them to be connected, a database's address or a code
-host's access token. The answers come from your Malleo workspace: figures, settings and what your app's users asked
+period, a rule you asked for, a note, and, only when you ask for them to be connected, a database's address, a code
+host's or tracker's token, an AI provider key or a people data service's key. The answers come from your Malleo workspace: figures, settings and what your app's users asked
 for. Your users' names and emails stay hidden unless a workspace admin turns them on. Malleo's
 [privacy policy](https://getmalleo.com/legal/privacy) covers what Malleo keeps.
 

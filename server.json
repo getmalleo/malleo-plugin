@@ -3,7 +3,7 @@
   "name": "com.getmalleo/malleo",
   "title": "Malleo",
   "description": "Set Malleo up in your web app and read its insights, requests, usage and access rules.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://getmalleo.com/docs#mcp",
   "repository": {
     "url": "https://github.com/getmalleo/malleo-plugin",
